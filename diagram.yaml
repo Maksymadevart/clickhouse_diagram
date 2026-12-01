@@ -937,6 +937,78 @@ tables:
     is_mview: false
     docs_url: insert_link_here
     etl_url: insert_link_here
+
+  - id: mysql_replica_driver_challenge
+    schema: mysql_replica
+    name: driver_challenge
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_driver_challenge_config
+    schema: mysql_replica
+    name: driver_challenge_config
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_driver_level_calculator_state
+    schema: mysql_replica
+    name: driver_level_calculator_state
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_driver_level_config
+    schema: mysql_replica
+    name: driver_level_config
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_driver_level_config_log
+    schema: mysql_replica
+    name: driver_level_config_log
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_driver_level_driver_list
+    schema: mysql_replica
+    name: driver_level_driver_list
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_driver_level_log
+    schema: mysql_replica
+    name: driver_level_log
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_driver_level_scores_log
+    schema: mysql_replica
+    name: driver_level_scores_log
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
 edges:
 # ============================================================
 # EDGES — lineage relationships

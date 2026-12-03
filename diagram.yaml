@@ -1009,6 +1009,42 @@ tables:
     is_mview: false
     docs_url: insert_link_here
     etl_url: insert_link_here
+
+  - id: mysql_replica_partner_list
+    schema: mysql_replica
+    name: partner_list
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_quick_cities_filter
+    schema: mysql_replica
+    name: quick_cities_filter
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_surge_clients
+    schema: mysql_replica
+    name: surge_clients
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_surge_drivers
+    schema: mysql_replica
+    name: surge_drivers
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
 edges:
 # ============================================================
 # EDGES — lineage relationships

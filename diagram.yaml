@@ -1063,6 +1063,33 @@ tables:
     is_mview: false
     docs_url: insert_link_here
     etl_url: insert_link_here
+
+  - id: mysql_replica_client_promo_campaign
+    schema: mysql_replica
+    name: client_promo_campaign
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_client_promo_campaign_alias
+    schema: mysql_replica
+    name: client_promo_campaign_alias
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
+
+  - id: mysql_replica_client_promo_codes
+    schema: mysql_replica
+    name: client_promo_codes
+    layer: review
+    icon: created
+    is_mview: false
+    docs_url: insert_link_here
+    etl_url: insert_link_here
 edges:
 # ============================================================
 # EDGES — lineage relationships
